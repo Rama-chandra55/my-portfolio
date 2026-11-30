@@ -8,7 +8,7 @@ A cosmic-themed interactive developer portfolio built with **React**, **Vite**, 
 
 - **Interactive 3D AI Robot (`RobotCanvas`)** — Built with Three.js (`MeshStandardMaterial`, warm key light, violet rim light, cyan fill). Smoothly tracks the visitor's cursor, blinks autonomously, wanders calmly when idle, and reacts in real time to ORBIT's voice states (`connecting`, `listening`, `thinking`, `speaking`).
 - **Cursor-Tracking Pill Button (`EyesButton`)** — Accessible pill button in the navbar whose pupils follow the cursor across the viewport, scale on proximity, blink periodically, and squeeze shut on press.
-- **ORBIT Voice AI Assistant (`#lets-talk`)** — Real-time WebRTC voice conversation powered by **LiveKit Cloud Agents** (`livekit-client` + `livekit-server-sdk`) via a serverless `/api/livekit-token` endpoint:
+- **ORBIT Voice AI Assistant (`#lets-talk`)** — Real-time WebRTC voice conversation powered by **LiveKit Cloud Agents** (`livekit-client` + `livekit-server-sdk`) via a serverless `/api/livekit-token` endpoint, backed by custom **MCP tools** ([orbit-portfolio-mcp](https://github.com/Rama-chandra55/orbit-portfolio-mcp/tree/main/orbit-portfolio-mcp-vercel)) serving portfolio knowledge:
   - 4-minute LiveKit `AccessToken` TTL & automatic session cap
   - 60-second idle-silence auto-disconnect
   - Per-IP 24-hour rate limit (2 sessions/day) + `localStorage` guard
