@@ -26,6 +26,7 @@ A cosmic-themed interactive developer portfolio built with **React**, **Vite**, 
 | **Frontend** | React 19, Vite, Tailwind CSS v4 |
 | **3D Graphics** | Three.js |
 | **Voice AI** | LiveKit Agents (`livekit-client`, `livekit-server-sdk`) |
+| **MCP Tools** | Custom Model Context Protocol server ([orbit-portfolio-mcp](https://github.com/Rama-chandra55/orbit-portfolio-mcp/tree/main/orbit-portfolio-mcp-vercel)) |
 | **GitHub Stats** | `react-github-calendar`, GitHub REST API |
 | **Email** | `@emailjs/browser` |
 | **Hosting** | Vercel (Static Frontend + `/api` Serverless Functions) |
