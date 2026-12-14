@@ -1,4 +1,4 @@
-# Ramachandra J — AI Engineer Portfolio
+# Ramachandra J — Portfolio
 
 A cosmic-themed interactive developer portfolio built with **React**, **Vite**, **Tailwind CSS**, and **Three.js**, featuring a real-time **ORBIT** voice AI assistant powered by **LiveKit Agents**, live GitHub contribution analytics, and an **EmailJS** contact system.
 
